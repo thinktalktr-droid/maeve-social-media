@@ -30,14 +30,32 @@ Contact sheet: `contact_sheet.jpg`
 Feed-size proof: `qa/feed_sheet.jpg`
 Builder: `build_pins.py`
 
+
+## jsDelivr (all @main returned HTTP 200)
+
+- `pins/2026-12-02/01_egg_cleanse_reading.jpg`: https://cdn.jsdelivr.net/gh/thinktalktr-droid/maeve-social-media@main/pins/2026-12-02/01_egg_cleanse_reading.jpg
+- `pins/2026-12-02/02_egg_evil_eye_cleanse.jpg`: https://cdn.jsdelivr.net/gh/thinktalktr-droid/maeve-social-media@main/pins/2026-12-02/02_egg_evil_eye_cleanse.jpg
+- `pins/2026-12-02/03_reconciliation_spell.jpg`: https://cdn.jsdelivr.net/gh/thinktalktr-droid/maeve-social-media@main/pins/2026-12-02/03_reconciliation_spell.jpg
+- `pins/2026-12-02/04_love_reconnection_ritual.jpg`: https://cdn.jsdelivr.net/gh/thinktalktr-droid/maeve-social-media@main/pins/2026-12-02/04_love_reconnection_ritual.jpg
+- `pins/2026-12-02/05_djinn_power_spell.jpg`: https://cdn.jsdelivr.net/gh/thinktalktr-droid/maeve-social-media@main/pins/2026-12-02/05_djinn_power_spell.jpg
+- `pins/2026-12-02/06_djinn_wish_ritual.jpg`: https://cdn.jsdelivr.net/gh/thinktalktr-droid/maeve-social-media@main/pins/2026-12-02/06_djinn_wish_ritual.jpg
+- `pins/2026-12-02/07_ifrit_djinn_reading.jpg`: https://cdn.jsdelivr.net/gh/thinktalktr-droid/maeve-social-media@main/pins/2026-12-02/07_ifrit_djinn_reading.jpg
+- `pins/2026-12-02/08_ifrit_fire_djinn.jpg`: https://cdn.jsdelivr.net/gh/thinktalktr-droid/maeve-social-media@main/pins/2026-12-02/08_ifrit_fire_djinn.jpg
+- `pins/2026-12-02/09_vampire_spell.jpg`: https://cdn.jsdelivr.net/gh/thinktalktr-droid/maeve-social-media@main/pins/2026-12-02/09_vampire_spell.jpg
+- `pins/2026-12-02/10_vampire_dark_magnetism.jpg`: https://cdn.jsdelivr.net/gh/thinktalktr-droid/maeve-social-media@main/pins/2026-12-02/10_vampire_dark_magnetism.jpg
+- `pins/2026-12-02/contact_sheet.jpg`: https://cdn.jsdelivr.net/gh/thinktalktr-droid/maeve-social-media@main/pins/2026-12-02/contact_sheet.jpg
+- `pins/2026-12-02/manifest.md`: https://cdn.jsdelivr.net/gh/thinktalktr-droid/maeve-social-media@main/pins/2026-12-02/manifest.md
+- `pins/2026-12-02/pins.json`: https://cdn.jsdelivr.net/gh/thinktalktr-droid/maeve-social-media@main/pins/2026-12-02/pins.json
+
 ## Pins
 
 ### 1. 01_egg_cleanse_reading.jpg
 
 - **Local path:** `/workspace/social/pins_2026-12-02/out/01_egg_cleanse_reading.jpg`
-- **Repo path (after upload):** `pins/2026-12-02/01_egg_cleanse_reading.jpg`
-- **jsDelivr (main):** _pending upload_
-- **jsDelivr (sha):** _pending upload_
+- **Repo path:** `pins/2026-12-02/01_egg_cleanse_reading.jpg`
+- **jsDelivr (main):** https://cdn.jsdelivr.net/gh/thinktalktr-droid/maeve-social-media@main/pins/2026-12-02/01_egg_cleanse_reading.jpg
+- **jsDelivr (sha, immutable):** https://cdn.jsdelivr.net/gh/thinktalktr-droid/maeve-social-media@7b275fe50e2cf2320b1dbdc1529575105545dd05/pins/2026-12-02/01_egg_cleanse_reading.jpg
+- **GitHub raw:** https://raw.githubusercontent.com/thinktalktr-droid/maeve-social-media/main/pins/2026-12-02/01_egg_cleanse_reading.jpg
 - **Product:** Egg Cleanse Reading With Photos (`4487175574`)
 - **Overlay:** EGG CLEANSE / READING  ·  sub: EVIL EYE · LIMPIA
 - **Title** (62 chars): Egg Cleanse Reading | Photo Limpia for the Evil Eye | Same Day
@@ -55,9 +73,10 @@ For reflection and entertainment only, 18+.
 ### 2. 02_egg_evil_eye_cleanse.jpg
 
 - **Local path:** `/workspace/social/pins_2026-12-02/out/02_egg_evil_eye_cleanse.jpg`
-- **Repo path (after upload):** `pins/2026-12-02/02_egg_evil_eye_cleanse.jpg`
-- **jsDelivr (main):** _pending upload_
-- **jsDelivr (sha):** _pending upload_
+- **Repo path:** `pins/2026-12-02/02_egg_evil_eye_cleanse.jpg`
+- **jsDelivr (main):** https://cdn.jsdelivr.net/gh/thinktalktr-droid/maeve-social-media@main/pins/2026-12-02/02_egg_evil_eye_cleanse.jpg
+- **jsDelivr (sha, immutable):** https://cdn.jsdelivr.net/gh/thinktalktr-droid/maeve-social-media@d7568f5e5ed9db8e6a67a53ca99f45c2390e61a7/pins/2026-12-02/02_egg_evil_eye_cleanse.jpg
+- **GitHub raw:** https://raw.githubusercontent.com/thinktalktr-droid/maeve-social-media/main/pins/2026-12-02/02_egg_evil_eye_cleanse.jpg
 - **Product:** Egg Cleanse Reading With Photos (`4487175574`)
 - **Overlay:** EVIL EYE / CLEANSE  ·  sub: EGG CLEANSE WITH PHOTOS
 - **Title** (59 chars): Evil Eye Cleanse | Egg Cleanse Reading With Photos | Limpia
@@ -75,9 +94,10 @@ For reflection and entertainment only, 18+.
 ### 3. 03_reconciliation_spell.jpg
 
 - **Local path:** `/workspace/social/pins_2026-12-02/out/03_reconciliation_spell.jpg`
-- **Repo path (after upload):** `pins/2026-12-02/03_reconciliation_spell.jpg`
-- **jsDelivr (main):** _pending upload_
-- **jsDelivr (sha):** _pending upload_
+- **Repo path:** `pins/2026-12-02/03_reconciliation_spell.jpg`
+- **jsDelivr (main):** https://cdn.jsdelivr.net/gh/thinktalktr-droid/maeve-social-media@main/pins/2026-12-02/03_reconciliation_spell.jpg
+- **jsDelivr (sha, immutable):** https://cdn.jsdelivr.net/gh/thinktalktr-droid/maeve-social-media@53daf5274b373b2c8a7c2f8669b383a2e8362cd0/pins/2026-12-02/03_reconciliation_spell.jpg
+- **GitHub raw:** https://raw.githubusercontent.com/thinktalktr-droid/maeve-social-media/main/pins/2026-12-02/03_reconciliation_spell.jpg
 - **Product:** Reconciliation Spell (`4574523283`)
 - **Overlay:** RECONCILIATION / SPELL  ·  sub: CAST ON YOUR NAME
 - **Title** (68 chars): Reconciliation Spell | Candle Ritual Cast on Your Name | Photo Proof
@@ -95,9 +115,10 @@ For reflection and entertainment only, 18+.
 ### 4. 04_love_reconnection_ritual.jpg
 
 - **Local path:** `/workspace/social/pins_2026-12-02/out/04_love_reconnection_ritual.jpg`
-- **Repo path (after upload):** `pins/2026-12-02/04_love_reconnection_ritual.jpg`
-- **jsDelivr (main):** _pending upload_
-- **jsDelivr (sha):** _pending upload_
+- **Repo path:** `pins/2026-12-02/04_love_reconnection_ritual.jpg`
+- **jsDelivr (main):** https://cdn.jsdelivr.net/gh/thinktalktr-droid/maeve-social-media@main/pins/2026-12-02/04_love_reconnection_ritual.jpg
+- **jsDelivr (sha, immutable):** https://cdn.jsdelivr.net/gh/thinktalktr-droid/maeve-social-media@0560ee07ebc699d632fc48bf308f6eec4917e09b/pins/2026-12-02/04_love_reconnection_ritual.jpg
+- **GitHub raw:** https://raw.githubusercontent.com/thinktalktr-droid/maeve-social-media/main/pins/2026-12-02/04_love_reconnection_ritual.jpg
 - **Product:** Reconciliation Spell (`4574523283`)
 - **Overlay:** LOVE / RECONNECTION  ·  sub: RECONCILIATION RITUAL
 - **Title** (64 chars): Love Reconnection Ritual | Reconciliation Spell With Photo Proof
@@ -115,9 +136,10 @@ For reflection and entertainment only, 18+.
 ### 5. 05_djinn_power_spell.jpg
 
 - **Local path:** `/workspace/social/pins_2026-12-02/out/05_djinn_power_spell.jpg`
-- **Repo path (after upload):** `pins/2026-12-02/05_djinn_power_spell.jpg`
-- **jsDelivr (main):** _pending upload_
-- **jsDelivr (sha):** _pending upload_
+- **Repo path:** `pins/2026-12-02/05_djinn_power_spell.jpg`
+- **jsDelivr (main):** https://cdn.jsdelivr.net/gh/thinktalktr-droid/maeve-social-media@main/pins/2026-12-02/05_djinn_power_spell.jpg
+- **jsDelivr (sha, immutable):** https://cdn.jsdelivr.net/gh/thinktalktr-droid/maeve-social-media@37d0706c202ef77e759dd4c494b15b8f18b56dbd/pins/2026-12-02/05_djinn_power_spell.jpg
+- **GitHub raw:** https://raw.githubusercontent.com/thinktalktr-droid/maeve-social-media/main/pins/2026-12-02/05_djinn_power_spell.jpg
 - **Product:** Djinn Power Spell (`4580186014`)
 - **Overlay:** DJINN POWER / SPELL  ·  sub: WISH RITUAL
 - **Title** (65 chars): Djinn Power Spell | Wish Ritual to Remove Obstacles | Photo Proof
@@ -135,9 +157,10 @@ For reflection and entertainment only, 18+.
 ### 6. 06_djinn_wish_ritual.jpg
 
 - **Local path:** `/workspace/social/pins_2026-12-02/out/06_djinn_wish_ritual.jpg`
-- **Repo path (after upload):** `pins/2026-12-02/06_djinn_wish_ritual.jpg`
-- **jsDelivr (main):** _pending upload_
-- **jsDelivr (sha):** _pending upload_
+- **Repo path:** `pins/2026-12-02/06_djinn_wish_ritual.jpg`
+- **jsDelivr (main):** https://cdn.jsdelivr.net/gh/thinktalktr-droid/maeve-social-media@main/pins/2026-12-02/06_djinn_wish_ritual.jpg
+- **jsDelivr (sha, immutable):** https://cdn.jsdelivr.net/gh/thinktalktr-droid/maeve-social-media@e8a478ded68d9ed635adb4b2bfa6740d4cc2675b/pins/2026-12-02/06_djinn_wish_ritual.jpg
+- **GitHub raw:** https://raw.githubusercontent.com/thinktalktr-droid/maeve-social-media/main/pins/2026-12-02/06_djinn_wish_ritual.jpg
 - **Product:** Djinn Power Spell (`4580186014`)
 - **Overlay:** DJINN / RITUAL  ·  sub: REMOVE THE OBSTACLE
 - **Title** (69 chars): Djinn Ritual | Remove the Obstacle Wish Ritual | Same Day Photo Proof
@@ -155,9 +178,10 @@ For reflection and entertainment only, 18+.
 ### 7. 07_ifrit_djinn_reading.jpg
 
 - **Local path:** `/workspace/social/pins_2026-12-02/out/07_ifrit_djinn_reading.jpg`
-- **Repo path (after upload):** `pins/2026-12-02/07_ifrit_djinn_reading.jpg`
-- **jsDelivr (main):** _pending upload_
-- **jsDelivr (sha):** _pending upload_
+- **Repo path:** `pins/2026-12-02/07_ifrit_djinn_reading.jpg`
+- **jsDelivr (main):** https://cdn.jsdelivr.net/gh/thinktalktr-droid/maeve-social-media@main/pins/2026-12-02/07_ifrit_djinn_reading.jpg
+- **jsDelivr (sha, immutable):** https://cdn.jsdelivr.net/gh/thinktalktr-droid/maeve-social-media@ebc1b2dec4b0a9c6d7cf978cb5093f5cb7f50141/pins/2026-12-02/07_ifrit_djinn_reading.jpg
+- **GitHub raw:** https://raw.githubusercontent.com/thinktalktr-droid/maeve-social-media/main/pins/2026-12-02/07_ifrit_djinn_reading.jpg
 - **Product:** Ifrit Djinn Reading (`4592359794`)
 - **Overlay:** IFRIT DJINN / READING  ·  sub: THE FIRE DJINN
 - **Title** (65 chars): Ifrit Djinn Reading | Fire Djinn Lore and Ritual Guide | Same Day
@@ -175,9 +199,10 @@ For reflection and entertainment only, 18+.
 ### 8. 08_ifrit_fire_djinn.jpg
 
 - **Local path:** `/workspace/social/pins_2026-12-02/out/08_ifrit_fire_djinn.jpg`
-- **Repo path (after upload):** `pins/2026-12-02/08_ifrit_fire_djinn.jpg`
-- **jsDelivr (main):** _pending upload_
-- **jsDelivr (sha):** _pending upload_
+- **Repo path:** `pins/2026-12-02/08_ifrit_fire_djinn.jpg`
+- **jsDelivr (main):** https://cdn.jsdelivr.net/gh/thinktalktr-droid/maeve-social-media@main/pins/2026-12-02/08_ifrit_fire_djinn.jpg
+- **jsDelivr (sha, immutable):** https://cdn.jsdelivr.net/gh/thinktalktr-droid/maeve-social-media@d2f5a8e4e7affaad8e7d12b4318a96c32fc24d25/pins/2026-12-02/08_ifrit_fire_djinn.jpg
+- **GitHub raw:** https://raw.githubusercontent.com/thinktalktr-droid/maeve-social-media/main/pins/2026-12-02/08_ifrit_fire_djinn.jpg
 - **Product:** Ifrit Djinn Reading (`4592359794`)
 - **Overlay:** THE FIRE / DJINN  ·  sub: IFRIT READING · SIGIL
 - **Title** (61 chars): The Fire Djinn | Ifrit Reading with Personal Sigil | Same Day
@@ -195,9 +220,10 @@ For reflection and entertainment only, 18+.
 ### 9. 09_vampire_spell.jpg
 
 - **Local path:** `/workspace/social/pins_2026-12-02/out/09_vampire_spell.jpg`
-- **Repo path (after upload):** `pins/2026-12-02/09_vampire_spell.jpg`
-- **jsDelivr (main):** _pending upload_
-- **jsDelivr (sha):** _pending upload_
+- **Repo path:** `pins/2026-12-02/09_vampire_spell.jpg`
+- **jsDelivr (main):** https://cdn.jsdelivr.net/gh/thinktalktr-droid/maeve-social-media@main/pins/2026-12-02/09_vampire_spell.jpg
+- **jsDelivr (sha, immutable):** https://cdn.jsdelivr.net/gh/thinktalktr-droid/maeve-social-media@0c040561a0984d5e19abc23bdeb8a6e65d232dcc/pins/2026-12-02/09_vampire_spell.jpg
+- **GitHub raw:** https://raw.githubusercontent.com/thinktalktr-droid/maeve-social-media/main/pins/2026-12-02/09_vampire_spell.jpg
 - **Product:** Vampire Spell, Dark Magnetism Ritual (`4579963579`)
 - **Overlay:** VAMPIRE / SPELL  ·  sub: DARK MAGNETISM
 - **Title** (60 chars): Vampire Spell | Dark Magnetism Ritual | Same Day Photo Proof
@@ -215,9 +241,10 @@ For reflection and entertainment only, 18+.
 ### 10. 10_vampire_dark_magnetism.jpg
 
 - **Local path:** `/workspace/social/pins_2026-12-02/out/10_vampire_dark_magnetism.jpg`
-- **Repo path (after upload):** `pins/2026-12-02/10_vampire_dark_magnetism.jpg`
-- **jsDelivr (main):** _pending upload_
-- **jsDelivr (sha):** _pending upload_
+- **Repo path:** `pins/2026-12-02/10_vampire_dark_magnetism.jpg`
+- **jsDelivr (main):** https://cdn.jsdelivr.net/gh/thinktalktr-droid/maeve-social-media@main/pins/2026-12-02/10_vampire_dark_magnetism.jpg
+- **jsDelivr (sha, immutable):** https://cdn.jsdelivr.net/gh/thinktalktr-droid/maeve-social-media@fca3ecfa2bcd795e36a597f1d3dc76d88c1f83bf/pins/2026-12-02/10_vampire_dark_magnetism.jpg
+- **GitHub raw:** https://raw.githubusercontent.com/thinktalktr-droid/maeve-social-media/main/pins/2026-12-02/10_vampire_dark_magnetism.jpg
 - **Product:** Vampire Spell, Dark Magnetism Ritual (`4579963579`)
 - **Overlay:** DARK / MAGNETISM  ·  sub: VAMPIRE GLAMOUR RITUAL
 - **Title** (68 chars): Dark Magnetism Ritual | Vampire Glamour Spell | Same Day Photo Proof
